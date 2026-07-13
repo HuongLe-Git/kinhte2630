@@ -1,0 +1,8 @@
+{
+  "name": "kinhte2630",
+  "description": "Hệ thống tra cứu, so sánh chỉ tiêu kinh tế vĩ mô quốc gia \u0026 địa phương năm 2026 và giai đoạn 2026 - 2030 kèm bản đồ tương tác và biểu đồ trực quan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
