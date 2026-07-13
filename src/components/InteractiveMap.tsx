@@ -91,7 +91,7 @@ export default function InteractiveMap({
 
   // Load custom GeoJSON map containing Hoang Sa and Truong Sa
   useEffect(() => {
-    fetch("/vietnam.geojson")
+    fetch("./vietnam.geojson")
       .then((res) => {
         if (!res.ok) throw new Error("File not found");
         return res.json();
